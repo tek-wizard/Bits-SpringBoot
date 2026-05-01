@@ -1,0 +1,16 @@
+<nav class="topbar">
+    <div class="brand">
+        <span class="brand-mark">LM</span>
+        <div>
+            <h1>Library Management System</h1>
+            <p>Spring Boot JSP project</p>
+        </div>
+    </div>
+    <div class="nav-links">
+        <a href="${pageContext.request.contextPath}/authors">Authors</a>
+        <a href="${pageContext.request.contextPath}/books">Books</a>
+        <a href="${pageContext.request.contextPath}/books/joined-view">Book-Author View</a>
+        <a class="button-link accent" href="${pageContext.request.contextPath}/authors/new">New Author</a>
+        <a class="button-link" href="${pageContext.request.contextPath}/books/new">New Book</a>
+    </div>
+</nav>
